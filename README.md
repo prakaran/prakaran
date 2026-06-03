@@ -63,7 +63,7 @@ I'm always open to interesting opportunities, collaborations, or just a chat abo
 
 - **Email**: prakaranbhatt@gmail.com
 - **LinkedIn**: [linkedin.com/in/karan-bhatta](https://www.linkedin.com/in/karan-bhatta/)
-- **Portfolio**: [prakaran.com](https://prakaran.com)
+- **Portfolio**: [prakaran.com](https://www.prakaran.dev)
 
 <h1></h1>
 
