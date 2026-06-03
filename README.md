@@ -23,7 +23,7 @@
   <a href="https://www.linkedin.com/in/karan-bhatta/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://prakaran.com" target="_blank">
+  <a href="https://www.prakaran.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:prakaranbhatt@gmail.com">
@@ -63,7 +63,7 @@ I'm always open to interesting opportunities, collaborations, or just a chat abo
 
 - **Email**: prakaranbhatt@gmail.com
 - **LinkedIn**: [linkedin.com/in/karan-bhatta](https://www.linkedin.com/in/karan-bhatta/)
-- **Portfolio**: [prakaran.com](https://www.prakaran.dev)
+- **Portfolio**: [prakaran.dev](https://www.prakaran.dev)
 
 <h1></h1>
 
